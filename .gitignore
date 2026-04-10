@@ -1,0 +1,22 @@
+# Environment
+.env
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Data & logs (don't commit these)
+data/*.db
+logs/*.log
+
+# KenPom CSV (contains paid data — never commit)
+kenpom.csv
+*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
